@@ -36,6 +36,7 @@ return {
             "json",
             "rust",
             "hcl",
+            "ruby",
         }
         local filetypes = {
             "markdown",
@@ -59,6 +60,7 @@ return {
             "terraform",
             "terraform-vars",
             "hcl",
+            "ruby",
         }
         -- nvim-treesitter manages parser and query installation.
         -- tree-sitter CLI builds parser binaries during installation.

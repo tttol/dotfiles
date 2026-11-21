@@ -4,6 +4,8 @@ return {
     ---@module "ibl"
     ---@type ibl.config
     opts = {
+        -- Don't show a line in the code block on md files.
+        exclude = { filetypes = { "markdown", "mdx" } },
         indent = {
             char = "▏",
         },
