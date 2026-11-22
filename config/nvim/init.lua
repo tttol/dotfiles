@@ -159,6 +159,10 @@ vim.cmd.colorscheme("tokyonight")
 ------------------------------------------------
 
 -- vim.g.mapleader = " "
+for _, arrow in ipairs({ '<Left>', '<Down>', '<Up>', '<Right>' }) do
+    vim.keymap.set({ 'n', 'x', 'i' }, arrow, '<Nop>', { desc = 'Practice hjkl navigation' })
+end
+
 vim.api.nvim_set_keymap('n', '<C-u>', '10<C-u>', { noremap = true, silent = true })
 vim.api.nvim_set_keymap('n', '<C-d>', '10<C-d>', { noremap = true, silent = true })
 vim.api.nvim_set_keymap('n', 'e', '$', { noremap = true, silent = true })
