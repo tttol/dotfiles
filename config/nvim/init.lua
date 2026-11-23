@@ -165,8 +165,8 @@ end
 
 vim.api.nvim_set_keymap('n', '<C-u>', '10<C-u>', { noremap = true, silent = true })
 vim.api.nvim_set_keymap('n', '<C-d>', '10<C-d>', { noremap = true, silent = true })
-vim.api.nvim_set_keymap('n', 'e', '$', { noremap = true, silent = true })
-vim.api.nvim_set_keymap('v', 'e', '$', { noremap = true, silent = true })
+-- vim.api.nvim_set_keymap('n', 'e', '$', { noremap = true, silent = true })
+-- vim.api.nvim_set_keymap('v', 'e', '$', { noremap = true, silent = true })
 vim.api.nvim_set_keymap('n', '<C-[>', '<C-o>', { noremap = true, silent = true })
 vim.api.nvim_set_keymap('n', '<C-]>', '<C-i>', { silent = true })
 vim.api.nvim_set_keymap('n', '<Esc>', '<Nop>', { noremap = true, silent = true }) -- Not to go prev buffer when entering <Esc>
