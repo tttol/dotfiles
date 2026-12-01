@@ -22,6 +22,10 @@ return {
                 highlight_grey = 'Comment'
             },
         })
+        for _, start_pair in ipairs({ '```', '```.*$' }) do
+            table.insert(npairs.get_rule(start_pair).filetypes, 'mdx')
+        end
+        npairs.force_attach()
         local remap = vim.api.nvim_set_keymap
         local npairs_ok, _ = pcall(require, 'nvim-autopairs')
         if npairs_ok then
