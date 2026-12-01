@@ -27,7 +27,7 @@ vim.api.nvim_create_autocmd("FileType", {
     pattern = { "markdown", "mdx" },
     callback = function()
         vim.bo.formatoptions = vim.bo.formatoptions .. "ro"
-        vim.bo.comments = "b:-,b:*,b:+,b:1."
+        vim.bo.comments = "b:-,b:*,b:+"
     end,
 })
 -- disable netrw at the very start of your init.lua
