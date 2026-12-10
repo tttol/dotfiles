@@ -60,7 +60,7 @@ def run_luna_review(prompt: str) -> str:
         "--sandbox",
         "read-only",
         "--model",
-        "gpt-5.6-luna",
+        "gpt-6.1-terra",
         "--config",
         'model_reasoning_effort="low"',
         "--color",
@@ -132,7 +132,7 @@ def evaluate_prompt(
         bounded_feedback = f"{bounded_feedback.rstrip()}\n\n[Feedback truncated.]"
     return {
         "systemMessage": (
-            "English feedback (GPT-5.6-Luna, low reasoning):\n\n"
+            "English feedback (GPT-6.1-terra, low reasoning):\n\n"
             f"{bounded_feedback}{log_warning}"
         )
     }
