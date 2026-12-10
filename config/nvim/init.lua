@@ -74,6 +74,7 @@ vim.filetype.add({
   },
 })
 vim.treesitter.language.register('markdown', 'mdx')
+require('markdown_images').setup()
 ------------------------------------------------
 --- COLOR
 ------------------------------------------------
