@@ -126,3 +126,6 @@ export FZF_DEFAULT_COMMAND="fd --type d --hidden --follow --exclude .git --exclu
 
 # neovim
 export PATH="$HOME/nvim-macos-arm64/bin:$PATH"
+
+# devcontinaer
+export PATH="$HOME/.devcontainers/bin:$PATH"
