@@ -1,17 +1,13 @@
 {
-  "description": "Review user prompts for natural English when they are submitted.",
   "hooks": {
-    "UserPromptSubmit": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "python3 -B ~/.codex/hooks/english_review.py",
-            "timeout": 120,
-            "statusMessage": "Reviewing prompt English"
-          }
-        ]
-      }
-    ]
+//    "UserPromptSubmit": [
+//      {
+//        "hooks": [
+       //   {
+       //     "type": "command",
+       //     "command": "python3 -B ~/.codex/hooks/english_review.py",
+       //     "timeout": 120,
+       //     "statusMessage": "Reviewing prompt English"
+       //   }
   }
 }
